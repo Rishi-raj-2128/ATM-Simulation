@@ -1,7 +1,7 @@
 import data
 
 def show_statement():
-    print("\n📄 Transaction Statement:")
+    print("\n Transaction Statement:")
     
     if not data.transactions:
         print("No transactions yet.")
