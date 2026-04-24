@@ -10,4 +10,4 @@ def withdraw():
     else:
         data.balance -= amount
         data.transactions.append(f"Withdrawn: ₹{amount}")
-        print(f"₹{amount} withdrawn successfully!")
+        print(f"₹{amount} withdrawn successfully!")  
