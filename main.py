@@ -26,8 +26,8 @@ while True:
         show_statement()
 
     elif choice == "5":
-        print("👋 Thank you for using ATM!")
+        print(" Thank you for using ATM!")
         break
 
     else:
-        print("❌ Invalid choice! Try again.")
+        print("Invalid choice! Try again.")
