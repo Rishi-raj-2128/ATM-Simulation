@@ -1,13 +1,19 @@
+import math
 import data
 
+
 def withdraw():
-    amount = float(input("Enter amount to withdraw: ₹"))
-    
-    if amount <= 0:
-        print(" Invalid amount!")
+    try:
+        amount = float(input("Enter amount to withdraw: ₹"))
+    except (ValueError, EOFError):
+        print("Please enter a valid numeric amount.")
+        return
+
+    if not math.isfinite(amount) or amount <= 0:
+        print("Enter an amount greater than zero.")
     elif amount > data.balance:
-        print(" Insufficient balance!")
+        print("Insufficient balance!")
     else:
-        data.balance -= amount
-        data.transactions.append(f"Withdrawn: ₹{amount}")
-        print(f"₹{amount} withdrawn successfully!")  
+        data.balance = round(data.balance - amount, 2)
+        data.transactions.append(f"Withdrawn: ₹{amount:.2f}")
+        print(f"₹{amount:.2f} withdrawn successfully!")
